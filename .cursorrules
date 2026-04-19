@@ -1,0 +1,25 @@
+# Cursor Rules
+
+Aplicable a todo el repo. Cursor lee esto automáticamente.
+
+## Contexto obligatorio
+
+Lee `.ai/README.md` y los archivos que referencie ANTES de proponer código.
+
+## Estilo
+
+- Python 3.11+, type hints obligatorios en funciones públicas
+- Docstrings cortos (1-3 líneas), no obvios
+- Máximo 100 caracteres por línea
+- Sin comentarios redundantes
+
+## Arquitectura
+
+- Los módulos en `src/` deben ser importables independientemente
+- No introducir dependencias nuevas sin justificarlo (ver `.ai/decisions/`)
+- Tests en `tests/`, ejemplos en `examples/`
+
+## Al terminar tareas
+
+- Sugiere actualizar `.ai/STATE.md` si cambió el estado del proyecto
+- Si tomaste una decisión arquitectónica, sugiere crear un ADR nuevo
